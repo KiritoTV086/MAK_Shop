@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>MAK — Оформлення замовлення</title>
+    <link rel="stylesheet" href="../styles/style.css">
+</head>
+<body>
+    <header class="block">
+        <div class="logo">MAK</div>
+        <nav>
+            <a href="../index.html">Головна</a>
+            <a href="../index.html#novinki-section">Новинки</a>
+            <a href="catalog.html">Каталог</a>
+            <a href="cart.html" class="active">Кошик</a>
+            <a href="about.html">Про нас</a>
+        </nav>
+    </header>
+
+    <section class="block" style="max-width: 600px; margin: 0 auto 20px auto;">
+        <h2 class="title" style="margin-bottom: 20px;">Ваш кошик</h2>
+        <p style="margin-bottom: 20px; font-weight: bold;">Обраний товар: Худі — 7 500 ₴</p>
+        
+        <form action="#" onsubmit="alert('Замовлення оформлено успішно!'); return false;">
+            <div class="form-group">
+                <label>Ваше ПІБ:</label>
+                <input type="text" class="cube-input" placeholder="Іваненко Іван Іванович" required>
+            </div>
+            <div class="form-group">
+                <label>Телефон:</label>
+                <input type="tel" class="cube-input" placeholder="+380 (999) 000-00-00" required>
+            </div>
+            <div class="form-group">
+                <label>Адреса доставки:</label>
+                <input type="text" class="cube-input" placeholder="Місто, Вулиця, Будинок" required>
+            </div>
+
+            <div class="cart-buttons">
+                <button type="submit" class="btn btn-black">Замовити</button>
+                <a href="catalog.html" class="btn btn-white">Продовжити вибір товарів</a>
+            </div>
+        </form>
+    </section>
+
+    <footer class="block"><p>MAK</p></footer>
+</body>
+</html>
